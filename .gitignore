@@ -1,0 +1,9 @@
+# 生成物
+ai_news_*.md
+archive/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
